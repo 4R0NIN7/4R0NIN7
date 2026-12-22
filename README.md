@@ -3,7 +3,7 @@
 Software engineer with 5 years of commercial experience, now focused on **Java / Spring Boot + React** fullstack work. My background is **React Native and native Android**, mostly in healthcare and connected medical devices. Based in Poland, open to remote or hybrid (Kraków / Warsaw).
 
 - ☕ **Backend**: Java, Spring Boot (about 6 months commercially: REST, MySQL, Swagger, Docker)
-- ⚛️ **Frontend**: TypeScript, React, React Native, Redux Toolkit
+- ⚛️ **Frontend**: TypeScript, React (commercial web since Feb 2026: Redux, React Query), Next.js, React Native
 - 📡 **Real-time data**: BLE & TCP device communication, OpenGL / Skia rendering at 60 fps
 - 🧩 **Native**: Kotlin, Jetpack Compose, JSI and native modules in C++, Java and Objective-C
 - ✅ **Quality**: Jest, Detox, CI on GitHub Actions and Bitrise
