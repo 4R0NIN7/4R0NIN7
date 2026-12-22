@@ -1,14 +1,12 @@
 # Hi, I'm Piotr 👋
 
-Senior mobile developer: **React Native + native Android**, 5 years commercially, mostly in **healthcare and connected medical devices**. Based in Poland, open to remote or hybrid (Kraków / Warsaw).
+Software engineer with 5 years of commercial experience, now focused on **Java / Spring Boot + React** fullstack work. My background is **React Native and native Android**, mostly in healthcare and connected medical devices. Based in Poland, open to remote or hybrid (Kraków / Warsaw).
 
-I work where React Native meets native code:
-
-- 📡 **BLE & TCP** device communication: pairing, reconnection, data integrity
-- ⚡ **Real-time data streaming** and **OpenGL / Skia** rendering at 60 fps
-- 🧩 **JSI, Nitro and native modules** in C++, Kotlin, Java and Objective-C
-- 🤖 **Native Android**: Kotlin, Jetpack Compose, MVI/MVVM, Room
-- ✅ Quality: Jest, Detox, CI on GitHub Actions and Bitrise
+- ☕ **Backend**: Java, Spring Boot (about 6 months commercially: REST, MySQL, Swagger, Docker)
+- ⚛️ **Frontend**: TypeScript, React, React Native, Redux Toolkit
+- 📡 **Real-time data**: BLE & TCP device communication, OpenGL / Skia rendering at 60 fps
+- 🧩 **Native**: Kotlin, Jetpack Compose, JSI and native modules in C++, Java and Objective-C
+- ✅ **Quality**: Jest, Detox, CI on GitHub Actions and Bitrise
 
 Currently building the companion app for a wireless ultrasound probe at Vave Health (US). Most of my commercial code is closed-source, so the projects below show how I work.
 
@@ -21,7 +19,7 @@ Currently building the companion app for a wireless ultrasound probe at Vave Hea
 | [UberApp](https://github.com/4R0NIN7/UberApp) | Native Android + BLE: Kotlin, Jetpack Compose, Kable, Room, Protobuf |
 | [eTrasaMp3](https://github.com/4R0NIN7/eTrasaMp3) | React Native app with background GPS geofencing and automatic audio playback |
 
-**Stack:** React Native · TypeScript · Expo · Kotlin · Jetpack Compose · C++ / JSI · MobX-State-Tree · Redux Toolkit · Jest · Detox · GitHub Actions · Bitrise · AWS
+**Stack:** Java · Spring Boot · MySQL · Swagger · Docker · TypeScript · React · React Native · Redux Toolkit · Kotlin · Jetpack Compose · C++ / JSI · Jest · Detox · GitHub Actions · Bitrise · AWS
 
 **Languages:** English C1 · German B1 · Polish native
 
